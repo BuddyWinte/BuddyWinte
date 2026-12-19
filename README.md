@@ -1,6 +1,2 @@
-I legit suck at coding??
-
-i'll make this eventually, but i code
-
-buddywinte@gmail.com
-buddywinte on discord
+i don't use github anymore, only for projects where I HAVE to..please look at my stuff on codeberg:
+https://codeberg.org/buddywinte
